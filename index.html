@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Uma atividade fictícia do Aulito para experimentar tentativa, pista e revisão.">
+  <title>Aulito — prática com pista</title>
+  <link rel="icon" href="assets/personagem.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="demo.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <strong>Aulito</strong>
+    <span>Demonstração</span>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="title">
+      <div>
+        <p class="subject">Prática de matemática</p>
+        <h1 id="title">Como você pensou?</h1>
+        <p>Escolha uma resposta, peça uma pista se precisar e veja se mudou de ideia.</p>
+      </div>
+      <img src="assets/personagem.png" alt="Personagem azul do Aulito acenando" width="512" height="512">
+    </section>
+
+    <section class="practice" aria-labelledby="problem">
+      <p class="sample">Exercício fictício · pista pré-escrita</p>
+      <h2 id="problem">A maior categoria também é a maioria?</h2>
+      <p>Em uma estante há 8 livros de aventura, 6 de mistério e 5 de história. Os livros de aventura são a maioria da estante?</p>
+      <form id="practice-form">
+        <fieldset>
+          <legend>Minha resposta</legend>
+          <label><input type="radio" name="answer" value="yes" required> Sim</label>
+          <label><input type="radio" name="answer" value="no"> Não</label>
+          <label><input type="radio" name="answer" value="unsure"> Ainda não sei</label>
+        </fieldset>
+        <div class="actions">
+          <button type="submit" id="save">Registrar tentativa</button>
+          <button type="button" id="hint-button" class="secondary" hidden>Pedir uma pista</button>
+          <button type="button" id="restart" class="secondary" hidden>Recomeçar</button>
+        </div>
+      </form>
+      <div aria-live="polite" aria-atomic="true" id="feedback">
+        <p id="status"></p>
+        <p class="hint" id="hint" hidden><strong>Pista do Aulito.</strong> Compare a quantidade de livros de aventura com a das outras duas categorias juntas.</p>
+        <dl id="history" hidden>
+          <div><dt>Primeira tentativa</dt><dd id="first"></dd></div>
+          <div id="review-row" hidden><dt>Revisão</dt><dd id="review"></dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
